@@ -7,11 +7,17 @@
 
 <img src=".readme/hero.svg" alt="IPTV-ORG — Global TV Channels, One Place" width="100%">
 
+<br>
+
 # 🌍 IPTV-ORG
 
 ### Worldwide Live TV · M3U / M3U8 · Open Channel Directory
 
+<br>
+
 A community-driven collection of publicly available television streams from around the world — organized by **country, language, category, region, and source**.
+
+<br>
 
 ![Public](https://img.shields.io/badge/Access-Public-238636?style=flat-square)
 ![M3U](https://img.shields.io/badge/Format-M3U%20%2F%20M3U8-0969DA?style=flat-square)
@@ -20,14 +26,20 @@ A community-driven collection of publicly available television streams from arou
 ![GitHub Actions](https://img.shields.io/badge/Automation-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Unlicense](https://img.shields.io/badge/License-Unlicense-lightgrey?style=flat-square)
 
+<br>
+
 <a href="https://iptv-org.github.io/iptv/index.m3u"><img src="https://img.shields.io/badge/▶_ALL_CHANNELS-0969DA?style=for-the-badge" alt="All channels"></a>
 <a href="https://github.com/saeidrahmanbd/IPTV-ORG/blob/master/PLAYLISTS.md"><img src="https://img.shields.io/badge/🗂_EXPLORE_PLAYLISTS-8957E5?style=for-the-badge" alt="Explore playlists"></a>
 <a href="https://iptv-org.github.io/iptv/index.country.m3u"><img src="https://img.shields.io/badge/🌐_COUNTRY_PLAYLISTS-238636?style=for-the-badge" alt="Country playlists"></a>
 
-[📺 Playlist Catalogue](PLAYLISTS.md) ·
-[🌍 Channel Database](https://github.com/iptv-org/database) ·
-[🤝 Contributing](CONTRIBUTING.md) ·
+<br>
+
+[📺 Playlist Catalogue](PLAYLISTS.md) &nbsp;·&nbsp;
+[🌍 Channel Database](https://github.com/iptv-org/database) &nbsp;·&nbsp;
+[🤝 Contributing](CONTRIBUTING.md) &nbsp;·&nbsp;
 [❓ FAQ](FAQ.md)
+
+<br>
 
 <p>
 <a href="https://github.com/saeidrahmanbd/IPTV-ORG/stargazers"><img src="https://img.shields.io/github/stars/saeidrahmanbd/IPTV-ORG?style=for-the-badge&label=GitHub%20Stars&logo=github&color=F5C542" alt="GitHub Stars"></a>
@@ -37,14 +49,20 @@ A community-driven collection of publicly available television streams from arou
 
 </div>
 
+<br>
+
 ---
 
 ## ✨ Discover the collection
 
 IPTV-ORG makes it easier to explore live television streams through ready-to-use M3U playlists. Instead of one long list, the collection is published in multiple useful views, so you can browse channels by the information that matters to you.
 
+<br>
+
 <details open>
 <summary><strong>🌐 Browse by country or broadcast area</strong></summary>
+
+<br>
 
 Find channels grouped by country and region.
 
@@ -57,6 +75,8 @@ Find channels grouped by country and region.
 <details>
 <summary><strong>🎭 Browse by category</strong></summary>
 
+<br>
+
 Explore channels by programming genre, including entertainment, movies, music, news, sports, documentary, education, kids, lifestyle, and more.
 
 - [All categories — combined playlist](https://iptv-org.github.io/iptv/index.category.m3u)
@@ -66,6 +86,8 @@ Explore channels by programming genre, including entertainment, movies, music, n
 
 <details>
 <summary><strong>🗣️ Browse by language</strong></summary>
+
+<br>
 
 Discover channels according to their broadcast language.
 
@@ -77,11 +99,17 @@ Discover channels according to their broadcast language.
 <details>
 <summary><strong>📡 Browse by source</strong></summary>
 
+<br>
+
 Use source-specific playlists generated from the repository's internal stream collections.
 
 - [Browse source playlists and instructions](PLAYLISTS.md#grouped-by-sources)
 
 </details>
+
+<br>
+
+---
 
 ## 🚀 Quick start
 
@@ -92,7 +120,7 @@ Use source-specific playlists generated from the repository's internal stream co
 <li><strong>Paste and load.</strong> Save the playlist and allow the application to refresh its channel list.</li>
 </ol>
 
-### Main playlist URL
+### 🔗 Main playlist URL
 
 ```text
 https://iptv-org.github.io/iptv/index.m3u
@@ -100,24 +128,28 @@ https://iptv-org.github.io/iptv/index.m3u
 
 [Open / copy the main M3U playlist](https://iptv-org.github.io/iptv/index.m3u)
 
-### Compatible applications
+### 📱 Compatible applications
 
 M3U/M3U8 playlists can be used with many media players, including:
 
 | Player | Platforms |
-|---|---|
+|:---|:---|
 | [VLC](https://www.videolan.org/vlc/) | Windows, macOS, Linux, Android, iOS |
 | [Kodi](https://kodi.tv/) | Windows, macOS, Linux, Android and more |
 | [TiviMate](https://tivimate.com/) | Android TV |
 | Other M3U-compatible players | Depends on the application |
 
-Application features and setup steps may differ. IPTV-ORG is independent and is not affiliated with these players.
+> Application features and setup steps may differ. IPTV-ORG is independent and is not affiliated with these players.
+
+<br>
 
 ---
 
 ## 🧩 How the project is organized
 
 IPTV-ORG is part of a wider open-data ecosystem. Playlist entries use structured channel information, while related repositories provide complementary data and tools.
+
+<br>
 
 <div align="center">
 
@@ -128,19 +160,25 @@ IPTV-ORG is part of a wider open-data ecosystem. Playlist entries use structured
 
 </div>
 
+<br>
+
 Useful resources:
 
 - [IPTV-ORG project website](https://iptv-org.github.io/)
 - [API repository](https://github.com/iptv-org/api)
 - [Awesome IPTV — players and resources](https://github.com/iptv-org/awesome-iptv)
 
-**Please note:** A channel record in the database does not guarantee that a playable stream is available. EPG schedules are maintained separately and are not guaranteed for every channel.
+> **Please note:** A channel record in the database does not guarantee that a playable stream is available. EPG schedules are maintained separately and are not guaranteed for every channel.
+
+<br>
+
+---
 
 ## 🛠️ Development & automation
 
 This repository includes a Node.js and TypeScript toolchain for preparing, generating, formatting, and validating playlist data. GitHub Actions workflows support repeatable project tasks.
 
-### Local setup
+### 💻 Local setup
 
 **Requirements:** Git, Node.js, and npm.
 
@@ -150,10 +188,10 @@ cd IPTV-ORG
 npm install
 ```
 
-### Useful commands
+### ⚙️ Useful commands
 
 | Command | Description |
-|---|---|
+|:---|:---|
 | `npm run api:load` | Load project API data |
 | `npm run playlist:update` | Update playlist data |
 | `npm run playlist:generate` | Generate playlist outputs |
@@ -164,19 +202,25 @@ npm install
 | `npm test` | Run the test suite |
 | `npm run lint` | Lint scripts and tests |
 
-Some commands may require network access or repository-specific configuration. Review the scripts and workflow files before running maintenance tasks.
+> Some commands may require network access or repository-specific configuration. Review the scripts and workflow files before running maintenance tasks.
+
+<br>
+
+---
 
 ## 🤝 Contribute to the project
 
 Help improve channel information, stream references, and playlist quality. Contributions should follow the repository's data standards so that changes remain consistent throughout the project.
 
-Before submitting:
+**Before submitting:**
 
 1. Read the [Contributing Guide](CONTRIBUTING.md).
 2. Check whether the channel or stream already exists.
 3. Verify the stream ID and direct stream URL.
 4. Check stream stability, geographic restrictions, and tokenization.
 5. Use the appropriate issue template or submit a focused pull request.
+
+<br>
 
 <div align="center">
 
@@ -186,45 +230,71 @@ Before submitting:
 
 </div>
 
-Do not include private credentials, passwords, subscription details, or access tokens in issues or pull requests.
+<br>
+
+> Do not include private credentials, passwords, subscription details, or access tokens in issues or pull requests.
+
+<br>
+
+---
 
 ## ❓ Frequently asked questions
 
 <details>
 <summary><strong>Is IPTV-ORG an IPTV subscription service?</strong></summary>
 
+<br>
+
 No. IPTV-ORG is a public playlist collection. It does not sell subscriptions, provide user accounts, or guarantee access to channels.
+
 </details>
 
 <details>
 <summary><strong>Does IPTV-ORG host television broadcasts?</strong></summary>
 
+<br>
+
 No. The repository provides references to streams hosted by third parties. Playback is handled by the user's player and the external stream provider.
+
 </details>
 
 <details>
 <summary><strong>Why is a channel listed on the project website but missing from a playlist?</strong></summary>
 
+<br>
+
 The channel database is a directory of channel information, not a list of confirmed playable streams. A channel is included in a playlist only when an eligible stream reference is available for the generated output.
+
 </details>
 
 <details>
 <summary><strong>Why might a stream stop working?</strong></summary>
 
+<br>
+
 External providers can change or remove streams, impose geographic restrictions, or experience outages. The repository cannot guarantee continuous availability.
+
 </details>
 
 <details>
 <summary><strong>Does every channel include programme schedules?</strong></summary>
 
+<br>
+
 No. EPG coverage depends on separate schedule sources and channel matching. Visit the [EPG project](https://github.com/iptv-org/epg) for programme-guide information.
+
 </details>
 
 <details>
 <summary><strong>Can I request a channel or ask for a correction?</strong></summary>
 
+<br>
+
 Yes. Follow the [Contributing Guide](CONTRIBUTING.md) and use the appropriate issue template. Requests must meet the project's stream and metadata requirements.
+
 </details>
+
+<br>
 
 ---
 
@@ -240,6 +310,8 @@ Users are responsible for complying with applicable laws, copyright requirements
 
 The repository includes an [Unlicense](LICENSE) dedication for material covered by it. Third-party channel identities, logos, trademarks, stream endpoints, and linked content remain subject to their respective owners' rights and terms.
 
+<br>
+
 ---
 
 <div align="center">
@@ -248,12 +320,16 @@ The repository includes an [Unlicense](LICENSE) dedication for material covered 
 
 If this collection is useful, consider giving the repository a star and sharing it with other IPTV enthusiasts.
 
+<br>
+
 <a href="https://github.com/saeidrahmanbd/IPTV-ORG/stargazers"><img src="https://img.shields.io/badge/⭐_STAR_THIS_REPOSITORY-F5C542?style=for-the-badge&logo=github&logoColor=181717" alt="Star this repository"></a>
+
+<br>
 
 **Maintained by [Saeid Rahman](https://github.com/saeidrahmanbd)**
 
-[🌐 Project Website](https://iptv-org.github.io/) ·
-[📺 Playlist Catalogue](PLAYLISTS.md) ·
+[🌐 Project Website](https://iptv-org.github.io/) &nbsp;·&nbsp;
+[📺 Playlist Catalogue](PLAYLISTS.md) &nbsp;·&nbsp;
 [⬆ Back to top](#-iptv-org)
 
 </div>
