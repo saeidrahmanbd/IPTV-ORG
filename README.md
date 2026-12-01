@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src=".readme/preview.png" alt="IPTV-ORG playlist collection preview" width="100%">
+<img src=".readme/hero.svg" alt="IPTV-ORG — Global TV Channels, One Place" width="100%">
 
 # 🌍 IPTV-ORG
 
