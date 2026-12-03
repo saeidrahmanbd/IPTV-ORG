@@ -234,3 +234,4 @@ Runs a test of all the scripts described above.
 ```sh
 npm test
 ```
+

@@ -49,3 +49,4 @@ https://example.com/playlist.m3u8
 ```
 
 A complete list of public playlists can always be found in [PLAYLISTS.md](../PLAYLISTS.md).
+

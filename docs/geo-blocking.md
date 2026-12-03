@@ -10,3 +10,4 @@ https://example.com/playlist.m3u8
 ```
 
 The easiest way to make sure the stream works outside your country is to use services like [check-host.net](https://check-host.net/check-http) or a [VPN](https://en.wikipedia.org/wiki/Virtual_private_network).
+

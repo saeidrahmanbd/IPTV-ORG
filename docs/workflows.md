@@ -27,3 +27,4 @@ Runs when an issue is opened or edited. It checks the requests for errors using 
 ## validate_label
 
 Triggers when a new label is added to an issue. It checks the label, and if it's incorrect, the bot deletes it and leaves a comment explaining why.
+

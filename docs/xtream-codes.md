@@ -9,3 +9,4 @@ To make sure a link leads to an Xtream Codes server, copy the `hostname`, `port`
 `http(s)://{hostname}:{port}/panel_api.php?username={username}&password={password}`
 
 If the page loads a response, it confirms you are dealing with an Xtream Codes server.
+

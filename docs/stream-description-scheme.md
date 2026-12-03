@@ -30,3 +30,4 @@ Also, if necessary, you can specify a custom [HTTP User-Agent](https://developer
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://example.com/stream.m3u8
 ```
+
