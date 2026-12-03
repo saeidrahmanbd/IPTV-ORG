@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src=".readme/iptv-org-hero.jpg" alt="IPTV-ORG — Global TV Channels, One Place" width="100%">
+<img src=".readme/hero.svg" alt="IPTV-ORG — Global TV Channels, One Place" width="100%">
 
 <br>
 
